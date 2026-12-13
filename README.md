@@ -1,4 +1,4 @@
-# Kerala Bus Simulator - God's Own Roads (v4.5)
+# Kerala Bus Simulator - God's Own Roads
 A game by **dmk.exe("developer")**.
 
 ## Install
